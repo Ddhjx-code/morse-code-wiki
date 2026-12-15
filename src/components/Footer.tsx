@@ -24,6 +24,8 @@ export default function Footer() {
               <li><Link href="/morse-code-punctuation" className="text-gray-400 hover:text-white text-sm">Punctuation</Link></li>
               <li><Link href="/morse-code-patterns" className="text-gray-400 hover:text-white text-sm">Pattern Lookup</Link></li>
               <li><Link href="/numbers" className="text-gray-400 hover:text-white text-sm">Numbers 0-9</Link></li>
+              <li><Link href="/nato-phonetic-alphabet" className="text-gray-400 hover:text-white text-sm">NATO Phonetic Alphabet</Link></li>
+              <li><Link href="/nato-phonetic-alphabet-chart" className="text-gray-400 hover:text-white text-sm">NATO Chart</Link></li>
             </ul>
           </div>
           <div>
