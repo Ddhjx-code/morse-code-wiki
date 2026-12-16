@@ -10,7 +10,6 @@ const NAV_ITEMS = [
   { href: '/morse-code-bracelet', label: 'Bracelet' },
   { href: '/practice', label: 'Practice' },
   { href: '/learn', label: 'Learn' },
-  { href: '/nato-phonetic-alphabet', label: 'NATO' },
 ];
 
 export default function Header() {
