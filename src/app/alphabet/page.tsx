@@ -3,6 +3,7 @@ import { CHAR_TO_MORSE } from '@/lib/morse';
 import Link from 'next/link';
 import AdBanner from '@/components/AdBanner';
 import RelatedPages from '@/components/RelatedPages';
+import AlphabetQuickReference from '@/components/AlphabetQuickReference';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/alphabet' },
@@ -70,14 +71,32 @@ export default function AlphabetPage() {
       <h1 className="text-4xl font-bold text-white text-center mb-4">
         Morse Code Alphabet
       </h1>
-      <p className="text-gray-400 text-center max-w-2xl mx-auto mb-12">
+      <p className="text-gray-400 text-center max-w-2xl mx-auto mb-8">
         The complete International Morse Code alphabet with all 26 letters, numbers 0-9,
         and common punctuation marks. Each character is represented by a unique combination of dots (·) and dashes (−).
       </p>
 
+      <AlphabetQuickReference />
+
+      <p className="text-gray-400 text-center max-w-2xl mx-auto mb-12 text-sm">
+        Translating a whole message instead of looking up a single letter? Use the{' '}
+        <Link href="/morse-code-translator-to-english" className="text-blue-400 hover:text-blue-300 underline">
+          Morse to English translator
+        </Link>{' '}
+        or the{' '}
+        <Link href="/" className="text-blue-400 hover:text-blue-300 underline">
+          text to Morse translator
+        </Link>
+        . For the one signal everyone asks about, see{' '}
+        <Link href="/sos" className="text-blue-400 hover:text-blue-300 underline">
+          SOS in Morse code
+        </Link>
+        .
+      </p>
+
       {/* Letters A-Z */}
       <section className="mb-12">
-        <h2 className="text-2xl font-bold text-white mb-6">Letters A-Z</h2>
+        <h2 className="text-2xl font-bold text-white mb-6">Letters A-Z with Memory Aids</h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
           {LETTERS.map(letter => (
             <div

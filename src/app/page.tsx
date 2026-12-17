@@ -85,12 +85,24 @@ export default function Home() {
         <h2 className="text-2xl font-bold text-white text-center mb-8">
           Explore Morse Code
         </h2>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <QuickCard
             href="/alphabet"
             title="Alphabet A-Z"
-            description="Complete Morse code chart for all letters and numbers"
+            description="Complete Morse code chart for all letters and numbers, with copy"
             icon="·−"
+          />
+          <QuickCard
+            href="/morse-code-translator-to-english"
+            title="Morse to English"
+            description="Paste dots and dashes and get the English text back"
+            icon="⇄"
+          />
+          <QuickCard
+            href="/sos"
+            title="SOS Signal"
+            description="The distress signal, how to send it and why it has no gaps"
+            icon="✚"
           />
           <QuickCard
             href="/text-to-morse-code"
@@ -121,12 +133,6 @@ export default function Home() {
             title="Practice"
             description="Learn Morse code by listening and identifying letters"
             icon="⚑"
-          />
-          <QuickCard
-            href="/sos"
-            title="SOS Signal"
-            description="The distress signal, how to send it and why it has no gaps"
-            icon="✚"
           />
           <QuickCard
             href="/i-love-you"
@@ -243,8 +249,12 @@ export default function Home() {
           <Link href="/chart" className="text-blue-400 hover:text-blue-300">
             printable chart
           </Link>{' '}
-          puts the same table on one page for reading off screen. Single characters have their own
-          pages too —{' '}
+          puts the same table on one page for reading off screen. To go the other way, paste
+          dots and dashes into the{' '}
+          <Link href="/morse-code-translator-to-english" className="text-blue-400 hover:text-blue-300">
+            Morse to English translator
+          </Link>
+          . Single characters have their own pages too —{' '}
           <Link href="/s-in-morse-code" className="text-blue-400 hover:text-blue-300">
             S in Morse code
           </Link>

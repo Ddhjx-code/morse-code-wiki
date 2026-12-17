@@ -3,6 +3,7 @@ import Link from 'next/link';
 import SOSAudio from './SOSAudio';
 import AdBanner from '@/components/AdBanner';
 import RelatedPages from '@/components/RelatedPages';
+import CopyButton from '@/components/CopyButton';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/sos' },
@@ -28,13 +29,17 @@ export default function SOSPage() {
       <section className="mb-12">
         <div className="bg-gray-900 border border-gray-800 rounded-xl p-8 text-center">
           <p className="text-sm text-gray-400 uppercase tracking-wider mb-3">SOS Distress Signal</p>
-          <p className="text-4xl md:text-5xl font-mono text-red-400 tracking-[0.3em] mb-4">
-            · · · − − − · · ·
+          <p className="text-4xl md:text-5xl font-mono text-red-400 mb-3 select-all">
+            ...---...
           </p>
           <p className="text-gray-500 text-sm mb-6">
-            Three short · Three long · Three short — sent as one continuous sequence
+            Written ···———···: three short, three long, three short — sent as one continuous
+            signal with no gaps between the letters.
           </p>
-          <SOSAudio />
+          <div className="flex items-center justify-center gap-3 flex-wrap">
+            <SOSAudio />
+            <CopyButton text="...---..." label="Copy SOS" />
+          </div>
         </div>
       </section>
 

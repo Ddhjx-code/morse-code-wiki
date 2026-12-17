@@ -33,8 +33,17 @@ function rotateFrom(path: string) {
   return [...RELATED_LINKS.slice(start), ...RELATED_LINKS.slice(0, start)];
 }
 
+// The three pages this site is actively trying to push get a slot on every page;
+// the remaining three rotate so unrelated tools still get discovered.
+const PRIORITY = ['/alphabet', '/sos', '/morse-code-translator-to-english'];
+
 export default function RelatedPages({ currentPath }: { currentPath: string }) {
-  const links = rotateFrom(currentPath).filter(l => l.href !== currentPath).slice(0, 6);
+  const rotated = rotateFrom(currentPath).filter(l => l.href !== currentPath);
+  const priority = PRIORITY.map(href => rotated.find(l => l.href === href)).filter(
+    (l): l is (typeof RELATED_LINKS)[number] => Boolean(l)
+  );
+  const rest = rotated.filter(l => !PRIORITY.includes(l.href));
+  const links = [...priority, ...rest].slice(0, 6);
 
   return (
     <section className="mt-12 border-t border-gray-800 pt-8">

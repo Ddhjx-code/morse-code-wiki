@@ -98,14 +98,25 @@ export default function MorseCodeToEnglishPage() {
         Morse Code to English Translator
       </h1>
       <p className="text-gray-400 text-center max-w-3xl mx-auto mb-8">
-        Paste Morse code below and it decodes to English as you type. This page opens in the
-        Morse&nbsp;→&nbsp;English direction, so the top box takes dots and dashes and the bottom box
-        shows the decoded text.
+        Paste dots and dashes below and the English appears as you type. Free, no signup.
       </p>
 
-      <section className="mb-12">
+      <section className="mb-6">
         <MorseTranslator initialMode="morseToText" />
       </section>
+
+      <p className="text-center text-sm text-gray-500 max-w-3xl mx-auto mb-12">
+        This page opens in the Morse&nbsp;→&nbsp;English direction: the top box takes the code
+        and the bottom box shows the decoded text. Looking up a single character? See the{' '}
+        <Link href="/alphabet" className="text-blue-400 hover:text-blue-300 underline">
+          Morse code alphabet
+        </Link>{' '}
+        or{' '}
+        <Link href="/sos" className="text-blue-400 hover:text-blue-300 underline">
+          SOS
+        </Link>
+        .
+      </p>
 
       <section className="mb-12">
         <h2 className="text-2xl font-bold text-white mb-4">How the Decoding Works</h2>
